@@ -1,0 +1,4 @@
+wbacw.docker.wifibri.be {
+    reverse_proxy chatwoot-webhook:8080
+}
+
